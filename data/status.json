@@ -1,43 +1,43 @@
 {
  "cbb": {
-  "finals": 1241,
+  "finals": 1265,
   "history": [
    2025,
    2026
   ],
-  "next": "2026-11-28",
+  "next": "2026-11-29",
   "ok": true,
-  "rows": 2482,
+  "rows": 2530,
   "season": 2027,
-  "through": "2026-11-28",
-  "upcoming": 830
+  "through": "2026-11-29",
+  "upcoming": 839
  },
  "cfb": {
-  "finals": 749,
+  "finals": 764,
   "history": [
    2023,
    2024,
    2025
   ],
-  "next": "2026-11-28",
+  "next": "2026-12-04",
   "ok": true,
-  "rows": 1498,
+  "rows": 1528,
   "season": 2026,
   "through": "2026-11-28",
-  "upcoming": 21
+  "upcoming": 10
  },
  "epl": {
-  "finals": 114,
+  "finals": 120,
   "history": [
    2024,
    2025
   ],
-  "next": "2026-11-29",
+  "next": "2026-12-01",
   "ok": true,
-  "rows": 228,
+  "rows": 240,
   "season": 2026,
-  "through": "2026-11-28",
-  "upcoming": 30
+  "through": "2026-11-29",
+  "upcoming": 29
  },
  "golf": {
   "finals": 97,
@@ -63,31 +63,31 @@
   "upcoming": 0
  },
  "mls": {
-  "finals": 526,
+  "finals": 528,
   "history": [
    2024,
    2025
   ],
-  "next": "2026-11-28",
+  "next": "2026-12-02",
   "ok": true,
-  "rows": 1052,
+  "rows": 1056,
   "season": 2026,
   "through": "2026-11-28",
-  "upcoming": 7
+  "upcoming": 4
  },
  "nba": {
-  "finals": 283,
+  "finals": 286,
   "history": [
    2024,
    2025,
    2026
   ],
-  "next": "2026-11-28",
+  "next": "2026-11-29",
   "ok": true,
-  "rows": 566,
+  "rows": 572,
   "season": 2027,
   "through": "2026-11-28",
-  "upcoming": 127
+  "upcoming": 134
  },
  "nfl": {
   "finals": 168,
@@ -106,18 +106,18 @@
   "upcoming": 104
  },
  "nhl": {
-  "finals": 415,
+  "finals": 427,
   "history": [
    2023,
    2024,
    2025
   ],
-  "next": "2026-11-28",
+  "next": "2026-11-29",
   "ok": true,
-  "rows": 830,
+  "rows": 854,
   "season": 2026,
   "through": "2026-11-28",
-  "upcoming": 929
+  "upcoming": 917
  },
  "ucl": {
   "finals": 90,
@@ -140,6 +140,6 @@
   "rows": 0,
   "season": 2026,
   "through": "2026-11-21",
-  "upcoming": 22
+  "upcoming": 21
  }
 }
