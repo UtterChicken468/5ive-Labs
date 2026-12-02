@@ -1,16 +1,16 @@
 {
  "cbb": {
-  "finals": 1302,
+  "finals": 1355,
   "history": [
    2025,
    2026
   ],
-  "next": "2026-11-30",
+  "next": "2026-12-02",
   "ok": true,
-  "rows": 2604,
+  "rows": 2710,
   "season": 2027,
-  "through": "2026-11-30",
-  "upcoming": 848
+  "through": "2026-12-01",
+  "upcoming": 879
  },
  "cfb": {
   "finals": 764,
@@ -27,17 +27,17 @@
   "upcoming": 11
  },
  "epl": {
-  "finals": 120,
+  "finals": 121,
   "history": [
    2024,
    2025
   ],
-  "next": "2026-12-01",
+  "next": "2026-12-02",
   "ok": true,
-  "rows": 240,
+  "rows": 242,
   "season": 2026,
-  "through": "2026-11-29",
-  "upcoming": 30
+  "through": "2026-12-01",
+  "upcoming": 29
  },
  "golf": {
   "finals": 96,
@@ -73,47 +73,51 @@
   "rows": 1056,
   "season": 2026,
   "through": "2026-11-28",
-  "upcoming": 3
+  "upcoming": 7
  },
  "nba": {
-  "finals": 302,
+  "finals": 311,
   "history": [
    2024,
    2025,
    2026
   ],
-  "next": "2026-11-30",
+  "next": "2026-12-02",
   "ok": true,
-  "rows": 604,
+  "rows": 622,
   "season": 2027,
-  "through": "2026-11-30",
-  "upcoming": 128
+  "through": "2026-12-01",
+  "upcoming": 137
  },
  "nfl": {
-  "error": "HTTPError: HTTP Error 618: jwt:expired",
-  "ok": false,
-  "trace": [
-   "  File \"/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/urllib/request.py\", line 492, in _call_chain",
-   "    result = func(*args)",
-   "             ^^^^^^^^^^^",
-   "  File \"/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/urllib/request.py\", line 639, in http_error_default",
-   "    raise HTTPError(req.full_url, code, msg, hdrs, fp)",
-   "urllib.error.HTTPError: HTTP Error 618: jwt:expired"
-  ]
+  "finals": 179,
+  "history": [
+   2021,
+   2022,
+   2023,
+   2024,
+   2025
+  ],
+  "next": "2026-12-03",
+  "ok": true,
+  "rows": 358,
+  "season": 2026,
+  "through": "2026-11-30",
+  "upcoming": 93
  },
  "nhl": {
-  "finals": 433,
+  "finals": 444,
   "history": [
    2023,
    2024,
    2025
   ],
-  "next": "2026-11-30",
+  "next": "2026-12-02",
   "ok": true,
-  "rows": 866,
+  "rows": 888,
   "season": 2026,
-  "through": "2026-11-30",
-  "upcoming": 911
+  "through": "2026-12-01",
+  "upcoming": 900
  },
  "ucl": {
   "finals": 90,
@@ -136,6 +140,6 @@
   "rows": 0,
   "season": 2026,
   "through": "2026-11-21",
-  "upcoming": 24
+  "upcoming": 67
  }
 }
