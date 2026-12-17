@@ -1,16 +1,16 @@
 {
  "cbb": {
-  "finals": 1896,
+  "finals": 1940,
   "history": [
    2025,
    2026
   ],
-  "next": "2026-12-16",
+  "next": "2026-12-17",
   "ok": true,
-  "rows": 3792,
+  "rows": 3880,
   "season": 2027,
-  "through": "2026-12-15",
-  "upcoming": 777
+  "through": "2026-12-16",
+  "upcoming": 783
  },
  "cfb": {
   "finals": 775,
@@ -76,18 +76,18 @@
   "upcoming": 0
  },
  "nba": {
-  "finals": 383,
+  "finals": 396,
   "history": [
    2024,
    2025,
    2026
   ],
-  "next": "2026-12-16",
+  "next": "2026-12-17",
   "ok": true,
-  "rows": 766,
+  "rows": 792,
   "season": 2027,
-  "through": "2026-12-15",
-  "upcoming": 167
+  "through": "2026-12-16",
+  "upcoming": 166
  },
  "nfl": {
   "finals": 208,
@@ -106,18 +106,16 @@
   "upcoming": 64
  },
  "nhl": {
-  "finals": 546,
-  "history": [
-   2023,
-   2024,
-   2025
-  ],
-  "next": "2026-12-16",
-  "ok": true,
-  "rows": 1092,
-  "season": 2026,
-  "through": "2026-12-15",
-  "upcoming": 798
+  "error": "HTTPError: HTTP Error 400: Bad Request",
+  "ok": false,
+  "trace": [
+   "  File \"/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/urllib/request.py\", line 492, in _call_chain",
+   "    result = func(*args)",
+   "             ^^^^^^^^^^^",
+   "  File \"/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/urllib/request.py\", line 639, in http_error_default",
+   "    raise HTTPError(req.full_url, code, msg, hdrs, fp)",
+   "urllib.error.HTTPError: HTTP Error 400: Bad Request"
+  ]
  },
  "ucl": {
   "finals": 108,
