@@ -1,16 +1,16 @@
 {
  "cbb": {
-  "finals": 1986,
+  "finals": 2043,
   "history": [
    2025,
    2026
   ],
   "next": "2026-12-19",
   "ok": true,
-  "rows": 3972,
+  "rows": 4086,
   "season": 2027,
-  "through": "2026-12-18",
-  "upcoming": 900
+  "through": "2026-12-19",
+  "upcoming": 843
  },
  "cfb": {
   "finals": 775,
@@ -27,17 +27,17 @@
   "upcoming": 0
  },
  "epl": {
-  "finals": 154,
+  "finals": 155,
   "history": [
    2024,
    2025
   ],
-  "next": "2026-12-19",
+  "next": "2026-12-20",
   "ok": true,
-  "rows": 308,
+  "rows": 310,
   "season": 2026,
   "through": "2026-12-19",
-  "upcoming": 34
+  "upcoming": 33
  },
  "golf": {
   "finals": 98,
@@ -138,6 +138,6 @@
   "rows": 0,
   "season": 2026,
   "through": "2026-12-12",
-  "upcoming": 66
+  "upcoming": 67
  }
 }
