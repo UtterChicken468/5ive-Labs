@@ -1,16 +1,16 @@
 {
  "cbb": {
-  "finals": 2094,
+  "finals": 2108,
   "history": [
    2025,
    2026
   ],
-  "next": "2026-12-20",
+  "next": "2026-12-21",
   "ok": true,
-  "rows": 4188,
+  "rows": 4216,
   "season": 2027,
-  "through": "2026-12-20",
-  "upcoming": 812
+  "through": "2026-12-21",
+  "upcoming": 819
  },
  "cfb": {
   "finals": 775,
@@ -76,21 +76,21 @@
   "upcoming": 0
  },
  "nba": {
-  "finals": 418,
+  "finals": 425,
   "history": [
    2024,
    2025,
    2026
   ],
-  "next": "2026-12-20",
+  "next": "2026-12-21",
   "ok": true,
-  "rows": 836,
+  "rows": 850,
   "season": 2027,
   "through": "2026-12-20",
-  "upcoming": 166
+  "upcoming": 165
  },
  "nfl": {
-  "finals": 219,
+  "finals": 223,
   "history": [
    2021,
    2022,
@@ -98,12 +98,12 @@
    2024,
    2025
   ],
-  "next": "2026-12-20",
+  "next": "2026-12-21",
   "ok": true,
-  "rows": 438,
+  "rows": 446,
   "season": 2026,
   "through": "2026-12-20",
-  "upcoming": 53
+  "upcoming": 49
  },
  "nhl": {
   "error": "HTTPError: HTTP Error 400: Bad Request",
