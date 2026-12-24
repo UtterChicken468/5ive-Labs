@@ -1,16 +1,16 @@
 {
  "cbb": {
-  "finals": 2225,
+  "finals": 2231,
   "history": [
    2025,
    2026
   ],
   "next": "2026-12-23",
   "ok": true,
-  "rows": 4450,
+  "rows": 4462,
   "season": 2027,
-  "through": "2026-12-22",
-  "upcoming": 795
+  "through": "2026-12-23",
+  "upcoming": 789
  },
  "cfb": {
   "finals": 775,
