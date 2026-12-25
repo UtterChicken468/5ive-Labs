@@ -10,7 +10,7 @@
   "rows": 4468,
   "season": 2027,
   "through": "2026-12-23",
-  "upcoming": 839
+  "upcoming": 846
  },
  "cfb": {
   "finals": 775,
@@ -87,10 +87,10 @@
   "rows": 906,
   "season": 2027,
   "through": "2026-12-23",
-  "upcoming": 161
+  "upcoming": 169
  },
  "nfl": {
-  "finals": 224,
+  "finals": 225,
   "history": [
    2021,
    2022,
@@ -98,12 +98,12 @@
    2024,
    2025
   ],
-  "next": "2026-12-24",
+  "next": "2026-12-25",
   "ok": true,
-  "rows": 448,
+  "rows": 450,
   "season": 2026,
-  "through": "2026-12-21",
-  "upcoming": 48
+  "through": "2026-12-24",
+  "upcoming": 47
  },
  "nhl": {
   "error": "HTTPError: HTTP Error 400: Bad Request",
