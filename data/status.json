@@ -76,7 +76,7 @@
   "upcoming": 0
  },
  "nba": {
-  "finals": 453,
+  "finals": 456,
   "history": [
    2024,
    2025,
@@ -84,10 +84,10 @@
   ],
   "next": "2026-12-25",
   "ok": true,
-  "rows": 906,
+  "rows": 912,
   "season": 2027,
-  "through": "2026-12-23",
-  "upcoming": 169
+  "through": "2026-12-25",
+  "upcoming": 166
  },
  "nfl": {
   "finals": 225,
