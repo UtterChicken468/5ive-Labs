@@ -1,16 +1,16 @@
 {
  "cbb": {
-  "finals": 2378,
+  "finals": 2385,
   "history": [
    2025,
    2026
   ],
-  "next": "2026-12-31",
+  "next": "2027-01-01",
   "ok": true,
-  "rows": 4756,
+  "rows": 4770,
   "season": 2027,
-  "through": "2026-12-31",
-  "upcoming": 1039
+  "through": "2027-01-01",
+  "upcoming": 1046
  },
  "cfb": {
   "finals": 775,
@@ -42,12 +42,12 @@
  "golf": {
   "finals": 98,
   "history": [],
-  "next": null,
+  "next": "2027-01-21",
   "ok": true,
   "rows": 0,
-  "season": 2026,
+  "season": 2027,
   "through": "2026-12-10",
-  "upcoming": 0
+  "upcoming": 3
  },
  "mlb": {
   "finals": 2469,
@@ -76,21 +76,21 @@
   "upcoming": 0
  },
  "nba": {
-  "finals": 503,
+  "finals": 506,
   "history": [
    2024,
    2025,
    2026
   ],
-  "next": "2026-12-31",
+  "next": "2027-01-01",
   "ok": true,
-  "rows": 1006,
+  "rows": 1012,
   "season": 2027,
   "through": "2026-12-31",
-  "upcoming": 161
+  "upcoming": 169
  },
  "nfl": {
-  "finals": 240,
+  "finals": 241,
   "history": [
    2021,
    2022,
@@ -98,12 +98,12 @@
    2024,
    2025
   ],
-  "next": "2026-12-31",
+  "next": "2027-01-02",
   "ok": true,
-  "rows": 480,
+  "rows": 482,
   "season": 2026,
-  "through": "2026-12-28",
-  "upcoming": 32
+  "through": "2026-12-31",
+  "upcoming": 31
  },
  "nhl": {
   "error": "HTTPError: HTTP Error 400: Bad Request",
@@ -136,7 +136,7 @@
   "next": "2027-01-16",
   "ok": true,
   "rows": 0,
-  "season": 2026,
+  "season": 2027,
   "through": "2026-12-12",
   "upcoming": 70
  }
