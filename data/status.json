@@ -1,16 +1,16 @@
 {
  "cbb": {
-  "finals": 2346,
+  "finals": 2378,
   "history": [
    2025,
    2026
   ],
   "next": "2026-12-31",
   "ok": true,
-  "rows": 4692,
+  "rows": 4756,
   "season": 2027,
   "through": "2026-12-31",
-  "upcoming": 1071
+  "upcoming": 1039
  },
  "cfb": {
   "finals": 775,
@@ -76,7 +76,7 @@
   "upcoming": 0
  },
  "nba": {
-  "finals": 498,
+  "finals": 503,
   "history": [
    2024,
    2025,
@@ -84,10 +84,10 @@
   ],
   "next": "2026-12-31",
   "ok": true,
-  "rows": 996,
+  "rows": 1006,
   "season": 2027,
   "through": "2026-12-31",
-  "upcoming": 166
+  "upcoming": 161
  },
  "nfl": {
   "finals": 240,
