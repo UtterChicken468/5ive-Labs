@@ -1,16 +1,16 @@
 {
  "cbb": {
-  "finals": 2385,
+  "finals": 2395,
   "history": [
    2025,
    2026
   ],
   "next": "2027-01-01",
   "ok": true,
-  "rows": 4770,
+  "rows": 4790,
   "season": 2027,
   "through": "2027-01-01",
-  "upcoming": 1046
+  "upcoming": 1036
  },
  "cfb": {
   "finals": 775,
@@ -27,17 +27,17 @@
   "upcoming": 0
  },
  "epl": {
-  "finals": 180,
+  "finals": 181,
   "history": [
    2024,
    2025
   ],
-  "next": "2027-01-01",
+  "next": "2027-01-02",
   "ok": true,
-  "rows": 360,
+  "rows": 362,
   "season": 2026,
-  "through": "2026-12-30",
-  "upcoming": 20
+  "through": "2027-01-01",
+  "upcoming": 19
  },
  "golf": {
   "finals": 98,
@@ -76,7 +76,7 @@
   "upcoming": 0
  },
  "nba": {
-  "finals": 506,
+  "finals": 507,
   "history": [
    2024,
    2025,
@@ -84,10 +84,10 @@
   ],
   "next": "2027-01-01",
   "ok": true,
-  "rows": 1012,
+  "rows": 1014,
   "season": 2027,
-  "through": "2026-12-31",
-  "upcoming": 169
+  "through": "2027-01-01",
+  "upcoming": 168
  },
  "nfl": {
   "finals": 241,
